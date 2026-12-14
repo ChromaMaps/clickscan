@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="pages" path="pages/" />
+    <cache-path name="exports" path="exports/" />
+    <cache-path name="captures" path="captures/" />
+    <files-path name="crash" path="crash/" />
+</paths>

@@ -1,0 +1,9 @@
+// Workspace-only: repo.maven.apache.org is blocked here, repo1.maven.org is reachable.
+beforeSettings { s ->
+  s.pluginManagement.repositories { maven { url 'https://repo1.maven.org/maven2/' } }
+}
+settingsEvaluated { s ->
+  s.dependencyResolutionManagement.repositories { maven { url 'https://repo1.maven.org/maven2/' } }
+  s.pluginManagement.repositories.removeIf { it instanceof MavenArtifactRepository && it.url.toString().contains('repo.maven.apache.org') }
+  s.dependencyResolutionManagement.repositories.removeIf { it instanceof MavenArtifactRepository && it.url.toString().contains('repo.maven.apache.org') }
+}

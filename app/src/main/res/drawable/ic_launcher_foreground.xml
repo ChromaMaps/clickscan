@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Scan corners around a page with a folded corner. Ivory on terracotta. -->
+    <path android:strokeColor="#FAF9F5" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M32,42 L32,32 L42,32 M66,32 L76,32 L76,42 M76,66 L76,76 L66,76 M42,76 L32,76 L32,66" />
+    <path android:fillColor="#FAF9F5"
+        android:pathData="M44,39 L59,39 L65,45 L65,69 L44,69 Z" />
+    <path android:fillColor="#E8C4B4"
+        android:pathData="M59,39 L59,45 L65,45 Z" />
+    <path android:strokeColor="#C96442" android:strokeWidth="2.2" android:strokeLineCap="round"
+        android:pathData="M49,52 L60,52 M49,57 L60,57 M49,62 L55,62" />
+</vector>
